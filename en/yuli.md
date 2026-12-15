@@ -33,12 +33,6 @@ has_en: true
     </div>
   </section>
 
-  <div class="yuli-highlights">
-    <div class="yuli-stat"><span class="yuli-stat-num">40+</span><span class="yuli-stat-label">AVS standard proposals</span></div>
-    <div class="yuli-stat"><span class="yuli-stat-num">10+</span><span class="yuli-stat-label">Invention patent applications</span></div>
-    <div class="yuli-stat"><span class="yuli-stat-num">ICIP 2022</span><span class="yuli-stat-label">Best Paper Award (supervised students)</span></div>
-    <div class="yuli-stat"><span class="yuli-stat-num">2009</span><span class="yuli-stat-label">Hubei Technology Invention First Prize</span></div>
-  </div>
 
   <section class="yuli-section" id="bio">
     <h2 class="yuli-section-title">Biography</h2>
