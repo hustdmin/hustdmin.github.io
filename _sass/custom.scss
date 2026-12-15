@@ -1128,37 +1128,6 @@ li.toggle-container {
   text-decoration: underline;
 }
 
-// ---- 亮点数据 ----
-.yuli-highlights {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.9rem;
-  margin-top: 1.1rem;
-}
-.yuli-stat {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.15rem;
-  padding: 0.95rem 0.6rem;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 14px;
-  background: var(--global-card-bg-color);
-  text-align: center;
-}
-.yuli-stat-num {
-  font-size: 1.45rem;
-  font-weight: 800;
-  line-height: 1.25;
-  color: var(--global-theme-color);
-}
-.yuli-stat-label {
-  font-size: 0.8rem;
-  line-height: 1.5;
-  color: var(--global-text-color-light);
-}
-
 // ---- 分区卡片 ----
 .yuli-section {
   margin-top: 1.1rem;
@@ -1349,9 +1318,6 @@ li.toggle-container {
   }
   .yuli-avatar {
     width: 132px;
-  }
-  .yuli-highlights {
-    grid-template-columns: repeat(2, 1fr);
   }
   .yuli-section {
     padding: 1.25rem 1.15rem;
