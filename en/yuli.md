@@ -18,9 +18,7 @@ has_en: true
       <h1 class="yuli-name">Yu Li<span class="yuli-name-en">喻莉</span></h1>
       <p class="yuli-role">Professor, School of Electronic Information and Communications, Huazhong University of Science and Technology</p>
       <div class="yuli-chips">
-        <span class="yuli-chip yuli-chip--accent">Leader, Hubei Provincial AI Innovation Team</span>
-        <span class="yuli-chip">Leader, DMIN Group, Wuhan National Laboratory for Optoelectronics</span>
-        <span class="yuli-chip">Board Member, Patent Pool Committee, China AVS Standards Working Group</span>
+        <span class="yuli-chip yuli-chip--accent">Leader, DMIN Group, Wuhan National Laboratory for Optoelectronics</span>
         <span class="yuli-chip">IEEE Senior Member</span>
       </div>
       <nav class="yuli-anchor" aria-label="On-page navigation">
