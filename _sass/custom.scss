@@ -1015,3 +1015,349 @@ li.toggle-container {
   }
 }
 // END DMIN EDITORIAL NEWS SYSTEM
+
+
+// =============================================================================
+// 喻莉教授个人主页（/yuli/ 与 /en/yuli/ 共用）
+// =============================================================================
+.yuli-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-bottom: 1.2rem;
+}
+.yuli-page [id] {
+  scroll-margin-top: 88px;
+}
+
+.yuli-back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--global-text-color-light);
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+.yuli-back:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+// ---- 封面卡 ----
+.yuli-hero {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  padding: 1.8rem 2rem;
+  border-radius: 18px;
+  border: 1px solid var(--global-divider-color);
+  border-top: 4px solid var(--global-theme-color);
+  background-color: var(--global-card-bg-color);
+  background-image: linear-gradient(180deg, rgba(127, 127, 127, 0.07), rgba(127, 127, 127, 0) 55%);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+.yuli-avatar {
+  display: block;
+  width: 172px;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+}
+.yuli-hero-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.yuli-name {
+  margin: 0 0 0.3rem;
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--global-text-color);
+}
+.yuli-name-en {
+  margin-left: 0.75rem;
+  font-size: 0.42em;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--global-text-color-light);
+  vertical-align: middle;
+}
+.yuli-role {
+  margin: 0 0 0.9rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--global-text-color-light);
+}
+.yuli-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.yuli-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  background: rgba(127, 127, 127, 0.07);
+  color: var(--global-text-color);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.yuli-chip--accent {
+  border-color: transparent;
+  background: var(--global-theme-color);
+  color: #fff;
+}
+
+.yuli-anchor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin-top: 1.05rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--global-divider-color);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.yuli-anchor a {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+.yuli-anchor a:hover {
+  color: var(--global-hover-color);
+  text-decoration: underline;
+}
+
+// ---- 亮点数据 ----
+.yuli-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin-top: 1.1rem;
+}
+.yuli-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  padding: 0.95rem 0.6rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 14px;
+  background: var(--global-card-bg-color);
+  text-align: center;
+}
+.yuli-stat-num {
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--global-theme-color);
+}
+.yuli-stat-label {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+}
+
+// ---- 分区卡片 ----
+.yuli-section {
+  margin-top: 1.1rem;
+  padding: 1.5rem 1.8rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 16px;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+.yuli-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1rem;
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--global-text-color);
+}
+.yuli-section-title::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 4px;
+  height: 1.05em;
+  border-radius: 2px;
+  background: var(--global-theme-color);
+}
+.yuli-section p {
+  margin-bottom: 0.9rem;
+  font-size: 0.97rem;
+  line-height: 1.95;
+  color: var(--global-text-color);
+  text-align: justify;
+}
+.yuli-section p:last-child {
+  margin-bottom: 0;
+}
+.yuli-page--en .yuli-section p {
+  text-align: left;
+}
+
+// ---- 时间线 ----
+.yuli-timeline {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 1.3rem;
+  list-style: none;
+}
+.yuli-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--global-divider-color);
+}
+.yuli-timeline li {
+  position: relative;
+  padding: 0 0 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+.yuli-timeline li:last-child {
+  padding-bottom: 0;
+}
+.yuli-timeline li::before {
+  content: "";
+  position: absolute;
+  left: -1.08rem;
+  top: 0.5em;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--global-theme-color);
+  border-radius: 50%;
+  background: var(--global-card-bg-color);
+}
+.yuli-time {
+  display: inline-block;
+  margin-right: 0.55rem;
+  color: var(--global-theme-color);
+  font-size: 0.86rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+// ---- 研究方向标签 ----
+.yuli-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.yuli-tag {
+  padding: 0.4rem 0.95rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background: rgba(127, 127, 127, 0.07);
+  color: var(--global-text-color);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+// ---- 科研项目（编号列表） ----
+.yuli-projects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: yuli-proj;
+}
+.yuli-projects li {
+  counter-increment: yuli-proj;
+  position: relative;
+  padding: 0.6rem 0 0.6rem 2.3rem;
+  border-bottom: 1px dashed var(--global-divider-color);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+.yuli-projects li:first-child {
+  padding-top: 0.1rem;
+}
+.yuli-projects li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.yuli-projects li::before {
+  content: counter(yuli-proj);
+  position: absolute;
+  left: 0;
+  top: 0.78rem;
+  width: 1.55rem;
+  height: 1.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(127, 127, 127, 0.12);
+  color: var(--global-theme-color);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+.yuli-projects li:first-child::before {
+  top: 0.28rem;
+}
+
+// ---- 代表论著 CTA ----
+.yuli-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.yuli-cta .yuli-section-title {
+  margin-bottom: 0.35rem;
+}
+.yuli-cta p {
+  margin-bottom: 0;
+}
+.yuli-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 1.25rem;
+  border-radius: 999px;
+  background: var(--global-theme-color);
+  color: #fff !important;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.yuli-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+  text-decoration: none;
+}
+
+@media (max-width: 767.98px) {
+  .yuli-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.1rem;
+    padding: 1.4rem 1.25rem;
+  }
+  .yuli-avatar {
+    width: 132px;
+  }
+  .yuli-highlights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .yuli-section {
+    padding: 1.25rem 1.15rem;
+  }
+  .yuli-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
