@@ -32,12 +32,6 @@ has_en: true
     </div>
   </section>
 
-  <div class="yuli-highlights">
-    <div class="yuli-stat"><span class="yuli-stat-num">40+</span><span class="yuli-stat-label">AVS 标准提案</span></div>
-    <div class="yuli-stat"><span class="yuli-stat-num">10+</span><span class="yuli-stat-label">技术发明专利申请</span></div>
-    <div class="yuli-stat"><span class="yuli-stat-num">ICIP 2022</span><span class="yuli-stat-label">最佳论文奖（指导学生）</span></div>
-    <div class="yuli-stat"><span class="yuli-stat-num">2009</span><span class="yuli-stat-label">湖北省技术发明一等奖</span></div>
-  </div>
 
   <section class="yuli-section" id="bio">
     <h2 class="yuli-section-title">个人简介</h2>
