@@ -1,6 +1,11 @@
 <div class="card-item col">
+  {%- assign L = page.lang | default: "cn" -%}
   {%- if project.redirect -%}
-  <a href="{{ project.redirect }}">
+  {%- if L == 'en' and project.redirect_en -%}
+  <a href="{{ project.redirect_en | relative_url }}">
+  {%- else -%}
+  <a href="{{ project.redirect | relative_url }}">
+  {%- endif -%}
   {%- else -%}
   <a href="{{ project.url | relative_url }}">
   {%- endif -%}
@@ -15,7 +20,6 @@
         <div class="col-md-12">
         {%- endif -%}
           <div class="card-body">
-            {%- assign L = page.lang | default: "cn" -%}
             {%- if L == 'en' -%}
               {%- assign card_title = project.title_en | default: project.title -%}
               {%- assign card_desc = project.description_en | default: project.description -%}
