@@ -19,7 +19,6 @@ has_en: true
       <p class="yuli-role">Professor, School of Electronic Information and Communications, Huazhong University of Science and Technology</p>
       <div class="yuli-chips">
         <span class="yuli-chip yuli-chip--accent">Leader, DMIN Group, Wuhan National Laboratory for Optoelectronics</span>
-        <span class="yuli-chip">IEEE Senior Member</span>
       </div>
       <nav class="yuli-anchor" aria-label="On-page navigation">
         <a href="#bio">Biography</a>
