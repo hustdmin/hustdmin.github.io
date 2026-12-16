@@ -18,7 +18,7 @@ has_en: true
       <h1 class="yuli-name">Yu Li<span class="yuli-name-en">喻莉</span></h1>
       <p class="yuli-role">Professor, School of Electronic Information and Communications, Huazhong University of Science and Technology</p>
       <div class="yuli-chips">
-        <a class="yuli-chip yuli-chip--accent" href="mailto:hustlyu@hust.edu.cn"><i class="fas fa-envelope"></i>hustlyu@hust.edu.cn</a>
+        <a class="yuli-chip" href="mailto:hustlyu@hust.edu.cn"><i class="fas fa-envelope"></i>hustlyu@hust.edu.cn</a>
         <span class="yuli-chip"><i class="fas fa-location-dot"></i>Office: B307, East 17th Building</span>
       </div>
       <nav class="yuli-anchor" aria-label="On-page navigation">
