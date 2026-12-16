@@ -10,8 +10,6 @@ has_en: true
 
 <div class="yuli-page yuli-page--en">
 
-  <a class="yuli-back" href="{{ '/en/teachers/' | relative_url }}">← Back to Faculty</a>
-
   <section class="yuli-hero">
     <img class="yuli-avatar" src="{{ '/assets/img/teachers/LiYu.png' | relative_url }}" alt="Prof. Yu Li">
     <div class="yuli-hero-body">
