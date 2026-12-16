@@ -18,7 +18,6 @@ has_en: true
       <p class="yuli-role">华中科技大学电子信息与通信学院 · 二级教授 · 博士生导师</p>
       <div class="yuli-chips">
         <span class="yuli-chip yuli-chip--accent">武汉光电国家实验室 DMIN 研究团队负责人</span>
-        <span class="yuli-chip">IEEE Senior Member</span>
       </div>
       <nav class="yuli-anchor" aria-label="页内导航">
         <a href="#bio">个人简介</a>
