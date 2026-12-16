@@ -17,7 +17,7 @@ has_en: true
       <h1 class="yuli-name">喻莉<span class="yuli-name-en">Li Yu</span></h1>
       <p class="yuli-role">华中科技大学电子信息与通信学院 · 二级教授 · 博士生导师</p>
       <div class="yuli-chips">
-        <a class="yuli-chip yuli-chip--accent" href="mailto:hustlyu@hust.edu.cn"><i class="fas fa-envelope"></i>hustlyu@hust.edu.cn</a>
+        <a class="yuli-chip" href="mailto:hustlyu@hust.edu.cn"><i class="fas fa-envelope"></i>hustlyu@hust.edu.cn</a>
         <span class="yuli-chip"><i class="fas fa-location-dot"></i>办公地点：东十七楼 B307</span>
       </div>
       <nav class="yuli-anchor" aria-label="页内导航">
