@@ -18,6 +18,7 @@
 {%- endif -%}
 
 {%- if site.enable_busuanzi -%}
-  <!-- Busuanzi 页面阅读量统计 -->
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  <!-- 页面阅读量统计：Vercount（Busuanzi 兼容替代，输出同样的 busuanzi_value_* 元素） -->
+  <!-- 原 busuanzi.ibruce.info 自 2024 年起频繁 502，页面阅读量恒为 0，故切换 -->
+  <script defer src="https://events.vercount.one/js"></script>
 {%- endif -%}
