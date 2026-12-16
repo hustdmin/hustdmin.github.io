@@ -1108,6 +1108,23 @@ li.toggle-container {
   background: var(--global-theme-color);
   color: #fff;
 }
+.yuli-chip {
+  gap: 0.35rem;
+}
+a.yuli-chip {
+  text-decoration: none;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+a.yuli-chip:hover {
+  text-decoration: none;
+  color: inherit;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+a.yuli-chip--accent,
+a.yuli-chip--accent:hover {
+  color: #fff;
+}
 
 .yuli-anchor {
   display: flex;
